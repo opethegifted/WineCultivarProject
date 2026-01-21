@@ -1,0 +1,6 @@
+Name: Apara Opeyemi
+Matric Number: 22cd032114
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Joblib
+Live URL: https://winecultivarproject-tdfzuntj5pymyyflapgxgn.streamlit.app/
+GitHub Repository: https://github.com/opethegifted/WineCultivarProject
